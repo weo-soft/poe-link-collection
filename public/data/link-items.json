@@ -391,6 +391,14 @@
     "added": "2026-01-01T00:00:00Z",
     "icon": "/images/favicons/idolplanner.easyexile.tools.ico"
   },
+  "poe-atlas-planner": {
+    "name": "PoE Atlas Tree Planner",
+    "url": "https://poeatlasplanner.com/",
+    "description": "Browse PoE 1 Atlas progression and farming presets with source links, then adjust, save or share a tree. No account needed.",
+    "lastChecked": "2026-11-22T20:11:15Z",
+    "added": "2026-11-22T20:11:15Z",
+    "icon": "/images/favicons/poeatlasplanner.com.png"
+  },
   "phrecia-map-planner": {
     "name": "Phrecia Map Planner",
     "url": "https://exilelab.net/planner/index.html",
