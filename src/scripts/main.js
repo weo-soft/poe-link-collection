@@ -7,6 +7,7 @@ import { loadLinks, loadEvents, loadLeagues, loadUpdates, getCurrentGame, setCur
 import { renderAllCategories } from './links.js';
 import { renderNavigation, setupNavigationHandlers } from './navigation.js';
 import { renderEventsSection } from './events.js';
+import { renderFeaturedEventBanner, getFeaturedEvent } from './featured-event.js';
 import {
   getRunningLeagueForGame,
   LEAGUES_SECTION_EMPTY_CLASS,
@@ -189,7 +190,10 @@ async function switchGame(game) {
     try {
       const events = cachedEvents ?? await loadEvents();
       if (cachedEvents === null) cachedEvents = events;
-      renderEventsSection(eventsContainer, events, game);
+      const promotedEvent = getFeaturedEvent(events);
+      renderEventsSection(eventsContainer, events, game, {
+        featuredEventId: promotedEvent?.id ?? null,
+      });
 
       // Re-setup event suggestion button handler
       const suggestButton = eventsContainer.querySelector('#suggest-event-button');
@@ -257,6 +261,7 @@ async function init() {
     // Load and render categories, leagues, and events in parallel for better performance
     const eventsContainer = document.getElementById('events');
     const leaguesContainer = document.getElementById('leagues');
+    const featuredEventContainer = document.getElementById('featured-event');
 
     // Show loading state for events and leagues
     if (eventsContainer) {
@@ -300,7 +305,15 @@ async function init() {
       if (eventsResult.status === 'fulfilled') {
         cachedEvents = eventsResult.value;
         const currentGame = getCurrentGame();
-        renderEventsSection(eventsContainer, eventsResult.value, currentGame);
+
+        // Promote the featured event (e.g. PoE 2 1.0 Full Release) above the links
+        const promotedEvent = featuredEventContainer
+          ? renderFeaturedEventBanner(featuredEventContainer, eventsResult.value)
+          : null;
+
+        renderEventsSection(eventsContainer, eventsResult.value, currentGame, {
+          featuredEventId: promotedEvent?.id ?? null,
+        });
 
         // Setup event suggestion button handler
         const suggestButton = eventsContainer.querySelector('#suggest-event-button');

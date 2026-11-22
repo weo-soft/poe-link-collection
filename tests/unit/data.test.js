@@ -371,6 +371,28 @@ describe('validateEvent', () => {
     expect(validateEvent(event)).toBe(false);
   });
 
+  it('should accept event with valid optional featured flag', () => {
+    const event = {
+      id: 'test-event',
+      name: 'Test Event',
+      startDate: '2024-07-26T16:00:00Z',
+      endDate: '2024-12-02T16:00:00Z',
+      featured: true,
+    };
+    expect(validateEvent(event)).toBe(true);
+  });
+
+  it('should reject event with non-boolean featured flag', () => {
+    const event = {
+      id: 'test-event',
+      name: 'Test Event',
+      startDate: '2024-07-26T16:00:00Z',
+      endDate: '2024-12-02T16:00:00Z',
+      featured: 'yes',
+    };
+    expect(validateEvent(event)).toBe(false);
+  });
+
   it('should reject event with name exceeding 100 characters', () => {
     const event = {
       id: 'test-event',

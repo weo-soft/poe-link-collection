@@ -1,0 +1,165 @@
+/* Featured event banner (between game selector and link categories) */
+.featured-event {
+  position: relative;
+  margin-top: var(--poe-spacing-lg);
+  overflow: hidden;
+  border: 1px solid var(--poe-accent-secondary);
+  border-radius: var(--poe-border-radius);
+  background:
+    radial-gradient(130% 180% at 100% 0%, rgba(175, 96, 37, 0.35) 0%, rgba(175, 96, 37, 0) 55%),
+    linear-gradient(110deg, #241a12 0%, var(--poe-bg-secondary) 45%, #1c1613 100%);
+  box-shadow: var(--poe-shadow-lg);
+}
+
+.featured-event[hidden] {
+  display: none;
+}
+
+.featured-event::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--poe-accent-primary), transparent);
+}
+
+.featured-event-inner {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) minmax(290px, 360px);
+  align-items: center;
+  gap: var(--poe-spacing-lg);
+  padding: var(--poe-spacing-lg);
+}
+
+.featured-event-art {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 0;
+}
+
+.featured-event-art img {
+  display: block;
+  width: clamp(88px, 8vw, 124px);
+  height: auto;
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.55));
+}
+
+.featured-event-body {
+  min-width: 0;
+}
+
+.featured-event-kicker {
+  margin: 0 0 var(--poe-spacing-xs);
+  color: var(--poe-accent-primary);
+  font-size: var(--poe-font-size-sm);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.featured-event-title {
+  margin: 0 0 var(--poe-spacing-xs);
+  font-size: clamp(1.15rem, 2vw, 1.55rem);
+  line-height: 1.2;
+  color: var(--poe-text-primary);
+}
+
+.featured-event-date {
+  margin: 0;
+  font-size: var(--poe-font-size-sm);
+  color: var(--poe-text-secondary);
+}
+
+.featured-event-description {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  margin: var(--poe-spacing-sm) 0 0;
+  font-size: var(--poe-font-size-sm);
+  line-height: 1.5;
+  color: var(--poe-text-secondary);
+}
+
+.featured-event-countdown {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--poe-spacing-xs);
+  min-width: 0;
+}
+
+.featured-event-countdown-label {
+  font-size: var(--poe-font-size-sm);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-align: center;
+  color: var(--poe-accent-primary);
+}
+
+.featured-event-countdown-bar[hidden] {
+  display: none;
+}
+
+.featured-event-countdown-bar .league-countdown-segment {
+  padding: var(--poe-spacing-xs) 0.2rem var(--poe-spacing-sm);
+}
+
+.featured-event-countdown-bar .league-countdown-value {
+  font-size: clamp(1rem, 1.8vw, 1.25rem);
+}
+
+.featured-event-cta {
+  align-self: center;
+  font-size: var(--poe-font-size-sm);
+  font-weight: 600;
+  color: var(--poe-link-color);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.featured-event-cta:hover {
+  color: var(--poe-link-hover);
+}
+
+.featured-event--live .featured-event-countdown-label {
+  color: var(--poe-success);
+  font-size: var(--poe-font-size-base);
+}
+
+@media (max-width: 968px) {
+  .featured-event-inner {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .featured-event-countdown {
+    grid-column: 1 / -1;
+    width: 100%;
+    max-width: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .featured-event {
+    margin-top: var(--poe-spacing-md);
+  }
+
+  .featured-event-inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--poe-spacing-md);
+    padding: var(--poe-spacing-md);
+  }
+
+  .featured-event-art,
+  .featured-event-description {
+    display: none;
+  }
+
+  .featured-event-countdown {
+    grid-column: auto;
+  }
+}

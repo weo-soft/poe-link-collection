@@ -5,6 +5,10 @@
       "date": "2026-11-22T20:11:15Z",
       "entries": [
         {
+          "type": "note",
+          "message": "Added a countdown banner for the Path of Exile 2 1.0 Full Release above the link categories"
+        },
+        {
           "type": "added",
           "categoryId": "atlas",
           "linkName": "PoE Atlas Tree Planner",

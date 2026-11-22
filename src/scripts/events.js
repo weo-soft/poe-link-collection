@@ -268,8 +268,11 @@ export function renderEvent(container, event) {
  * @param {HTMLElement} container - Container element (usually #events)
  * @param {Array} events - Array of Event objects to render
  * @param {string} [currentGame] - Current game selection ('poe1' or 'poe2'), filters events by game
+ * @param {Object} [options]
+ * @param {string|null} [options.featuredEventId] - Event already promoted to the banner; not repeated in the list
  */
-export function renderEventsSection(container, events, currentGame = null) {
+export function renderEventsSection(container, events, currentGame = null, options = {}) {
+  const featuredEventId = options.featuredEventId ?? null;
   if (!container) {
     console.error('Events container not found');
     return;
@@ -311,6 +314,11 @@ export function renderEventsSection(container, events, currentGame = null) {
     try {
       // Exclude league-type items (they are displayed in the Leagues section)
       if (event.type === 'league') {
+        return false;
+      }
+
+      // The event promoted to the banner above the links is not repeated here
+      if (featuredEventId && event.id === featuredEventId) {
         return false;
       }
 

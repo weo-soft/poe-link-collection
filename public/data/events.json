@@ -17,6 +17,7 @@
     "endDate": "2026-12-12T21:00:00.000Z",
     "game": "poe2",
     "type": "event",
+    "featured": true,
     "bannerImageUrl": "/images/PoE2_Logo.png",
     "description": "Path of Exile 2 leaves Early Access and releases as a free-to-play game: complete six-Act campaign with Acts 5 and 6, the Shadow and Duelist classes, and the Conquerors of Wraeclast Challenge League (build a mercenary army, grow a stronghold, siege castles, automate your Atlas).",
     "detailsLink": "https://pathofexile2.com/fullrelease"

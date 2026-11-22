@@ -292,6 +292,38 @@ describe('Event Rendering Integration', () => {
     expect(eventItems[0].querySelector('.event-name').textContent).toBe('Test Event');
   });
 
+  it('should keep featured events out of the regular events list', () => {
+    const futureStart = new Date();
+    futureStart.setDate(futureStart.getDate() + 10);
+    const futureEnd = new Date();
+    futureEnd.setDate(futureEnd.getDate() + 20);
+
+    const events = [
+      {
+        id: 'featured-event',
+        name: 'Featured Event',
+        startDate: futureStart.toISOString(),
+        endDate: futureEnd.toISOString(),
+        type: 'event',
+        featured: true,
+      },
+      {
+        id: 'regular-event',
+        name: 'Regular Event',
+        startDate: futureStart.toISOString(),
+        endDate: futureEnd.toISOString(),
+        type: 'event',
+      },
+    ];
+
+    const container = document.getElementById('events');
+    renderEventsSection(container, events, null, { featuredEventId: 'featured-event' });
+
+    const eventItems = container.querySelectorAll('.event-item');
+    expect(eventItems).toHaveLength(1);
+    expect(eventItems[0].querySelector('.event-name').textContent).toBe('Regular Event');
+  });
+
   it('should display event dates correctly', () => {
     const event = {
       id: 'test-event',

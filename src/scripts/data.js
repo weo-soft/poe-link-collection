@@ -318,6 +318,11 @@ export function validateEvent(event) {
     }
   }
 
+  // Optional featured flag (promotes the event to the banner above the links)
+  if (event.featured !== undefined && typeof event.featured !== 'boolean') {
+    return false;
+  }
+
   // New optional fields validation
   // Banner image URL validation (optional)
   if (event.bannerImageUrl !== undefined) {
