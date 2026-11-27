@@ -133,7 +133,7 @@
     "description": "Tracking tool for Path of Exile – activity tracking, statistics and in-game overlay from your Client.txt log",
     "lastChecked": "2026-11-10T21:00:00Z",
     "added": "2026-03-04T00:00:00Z",
-    "icon": "/images/favicons/github.com.svg"
+    "icon": "/images/favicons/traxile.png"
   },
   "disenchant": {
     "name": "Disenchant",
@@ -157,7 +157,7 @@
     "description": "Chrome extension for Path of Exile trading",
     "lastChecked": "2026-11-10T21:00:00Z",
     "added": "2026-01-01T00:00:00Z",
-    "icon": "/images/favicons/chromewebstore.google.com.png"
+    "icon": "/images/favicons/easyexile-trade-extension.png"
   },
   "exilence-ce": {
     "name": "Exilence CE",
@@ -317,7 +317,7 @@
     "description": "UI overlay and customization tool",
     "lastChecked": "2026-11-10T21:00:00Z",
     "added": "2026-01-01T00:00:00Z",
-    "icon": "/images/favicons/github.com.svg"
+    "icon": "/images/favicons/exile-ui.png"
   },
   "mercurytrade": {
     "name": "MercuryTrade",
@@ -582,7 +582,7 @@
     "description": "Game tracker for Path of Exile - tracks everything that drops in your maps",
     "lastChecked": "2026-11-10T21:00:00Z",
     "added": "2026-01-01T00:00:00Z",
-    "icon": "/images/favicons/github.com.svg"
+    "icon": "/images/favicons/exile-diary.png"
   },
   "exile-tools": {
     "name": "Exile Tools",
@@ -768,7 +768,7 @@
     "description": "Helps you discover quality, independent wikis through alerts, redirects, and search filtering",
     "lastChecked": "2026-11-10T21:00:00Z",
     "added": "2026-01-01T00:00:00Z",
-    "icon": "/images/favicons/chromewebstore.google.com.png"
+    "icon": "/images/favicons/indie-wiki-buddy.png"
   },
   "indie-wiki-buddy-firefox": {
     "name": "Indie Wiki Buddy (Firefox)",
@@ -960,7 +960,7 @@
     "description": "UI and QoL overlay for Path of Exile 2 with minimalist design and seamless integration",
     "lastChecked": "2026-11-10T21:00:00Z",
     "added": "2026-01-01T00:00:00Z",
-    "icon": "/images/favicons/github.com.svg"
+    "icon": "/images/favicons/exile-ui.png"
   },
   "mercurytrade-poe2": {
     "name": "MercuryTrade",
@@ -1144,7 +1144,7 @@
     "description": "Lightweight PoE1 and PoE2 item & modifier overlay, copy an item, see the data instantly",
     "lastChecked": "2026-11-10T21:00:00Z",
     "added": "2026-01-01T00:00:00Z",
-    "icon": "/images/favicons/github.com.svg"
+    "icon": "/images/favicons/xilehud.png"
   },
   "poe2scout": {
     "name": "PoE2 Scout",
@@ -1174,14 +1174,16 @@
     "url": "https://domistae.github.io/poe2-leveling/",
     "description": "Interactive campaign and endgame leveling checklist for Path of Exile 2 — acts, interludes, all classes; progress saves in your browser",
     "lastChecked": "2026-11-10T21:00:00Z",
-    "added": "2026-05-17T00:00:00Z"
+    "added": "2026-05-17T00:00:00Z",
+    "icon": "/images/favicons/github.com.svg"
   },
   "atziri-temple-planner-poe2": {
     "name": "Atziri's Temple Planner",
     "url": "https://tetriszocker.github.io/atziri-temple-editor/",
     "description": "Interactive planner for Atziri's Temple in Path of Exile 2 with ingame placement rules and upgrade logic",
     "lastChecked": "2026-11-10T21:00:00Z",
-    "added": "2026-01-01T00:00:00Z"
+    "added": "2026-01-01T00:00:00Z",
+    "icon": "/images/favicons/github.com.svg"
   },
   "atziri-temple-planner-sulozor-poe2": {
     "name": "Atziri's Temple Planner (Sulozor)",
@@ -1197,7 +1199,7 @@
     "description": "A lightweight Path of Exile play time tracker. Tracks time when PoE is focused, dims the game window as you approach your daily limit, and sends notifications.",
     "lastChecked": "2026-11-10T21:00:00Z",
     "added": "2026-02-18T00:00:00Z",
-    "icon": "/images/favicons/github.com.svg"
+    "icon": "/images/favicons/fluxofexile.png"
   },
   "poedle": {
     "name": "POEdle",
@@ -1228,7 +1230,8 @@
     "url": "https://nskleckner.github.io/the-voids-decree/index.html",
     "description": "PoE randomizer - bind your soul to a randomized Ascendancy, Main Skill, with optional Keystone selection",
     "lastChecked": "2026-11-10T21:00:00Z",
-    "added": "2026-02-18T00:00:00Z"
+    "added": "2026-02-18T00:00:00Z",
+    "icon": "/images/favicons/github.com.svg"
   },
   "poedata-dev": {
     "name": "PoeData.dev",
@@ -1243,7 +1246,8 @@
     "url": "https://overlay.poe2.fyi/",
     "description": "Minimal PoE2 leveling overlay - tracks zone objectives, key passives and progression. Reads Client.txt, no game memory access. Free and open source.",
     "lastChecked": "2026-11-10T21:00:00Z",
-    "added": "2026-02-18T00:00:00Z"
+    "added": "2026-02-18T00:00:00Z",
+    "icon": "/images/favicons/fyi-overlay.png"
   },
   "pob-codes": {
     "name": "POB.codes",
@@ -1267,7 +1271,7 @@
     "description": "Chrome extension: shows profitable transfigured gems to hunt via Labyrinth Divine Font, with color-roll EV and per-gem probabilities on poe.ninja",
     "lastChecked": "2026-11-10T21:00:00Z",
     "added": "2026-03-02T00:00:00Z",
-    "icon": "/images/favicons/chromewebstore.google.com.png"
+    "icon": "/images/favicons/gemcheck.png"
   },
   "soothsayer": {
     "name": "Soothsayer",
@@ -1275,7 +1279,7 @@
     "description": "Real-time stacked deck opening desktop tracker with live profit from market prices",
     "lastChecked": "2026-11-10T21:00:00Z",
     "added": "2026-03-02T00:00:00Z",
-    "icon": "/images/favicons/github.com.svg"
+    "icon": "/images/favicons/soothsayer.png"
   },
   "poe-progress": {
     "name": "Path of Progress",
@@ -1315,7 +1319,7 @@
     "description": "Browser extension for Path of Exile trading (Chrome and Firefox releases)",
     "lastChecked": "2026-11-10T21:00:00Z",
     "added": "2026-03-02T00:00:00Z",
-    "icon": "/images/favicons/addons.mozilla.org.ico"
+    "icon": "/images/favicons/better-trading.png"
   },
   "from-rogs-to-riches": {
     "name": "From Rogs to Riches",
@@ -1331,6 +1335,6 @@
     "description": "Overlay tool for Path of Exile 2 that helps price ancient items",
     "lastChecked": "2026-11-10T21:00:00Z",
     "added": "2026-06-25T00:00:00Z",
-    "icon": "/images/favicons/github.com.svg"
+    "icon": "/images/favicons/poe-ancients-price-helper.png"
   }
 }
