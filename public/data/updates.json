@@ -1,6 +1,17 @@
 {
-  "lastUpdated": "2026-11-22T20:11:15Z",
+  "lastUpdated": "2026-11-27T19:55:00Z",
   "changelog": [
+    {
+      "date": "2026-11-27T19:55:00Z",
+      "entries": [
+        {
+          "type": "added",
+          "categoryId": "builds",
+          "linkName": "Buildschmiede",
+          "linkUrl": "https://buildschmiede.de/"
+        }
+      ]
+    },
     {
       "date": "2026-11-22T20:11:15Z",
       "entries": [

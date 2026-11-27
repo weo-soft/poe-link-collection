@@ -850,6 +850,14 @@
     "added": "2026-01-01T00:00:00Z",
     "icon": "/images/favicons/poebuilds.cc.png"
   },
+  "buildschmiede-poe2": {
+    "name": "Buildschmiede",
+    "url": "https://buildschmiede.de/",
+    "description": "German-language Path of Exile 2 guides explaining builds, campaign, bosses, and game terms",
+    "lastChecked": "2026-11-27T19:55:00Z",
+    "added": "2026-11-27T19:55:00Z",
+    "icon": "/images/favicons/buildschmiede.de.png"
+  },
   "filterblade-poe2": {
     "name": "FilterBlade",
     "url": "https://www.filterblade.xyz/?game=Poe2",
