@@ -202,11 +202,9 @@ export function renderCategory(container, category) {
   // Add full-width class for more-links category (special case)
   if (category.id === 'more-links') {
     section.classList.add('full-width');
-  } else {
-    // Add wide class for categories with more than 10 links (but not more-links)
-    if (category.links && category.links.length > 10) {
-      section.classList.add('wide');
-    }
+  } else if (category.links && category.links.length >= 10) {
+    // Categories with 10 or more links span two columns
+    section.classList.add('wide');
   }
   section.setAttribute('data-category-id', category.id);
   section.setAttribute('aria-labelledby', `category-${category.id}`);

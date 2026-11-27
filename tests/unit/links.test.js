@@ -185,6 +185,54 @@ describe('renderCategory', () => {
     const links = linksContainer.querySelectorAll('a.link-item');
     expect(links.length).toBe(2);
   });
+
+  it('should mark categories with exactly 10 links as wide', () => {
+    const category = {
+      id: 'builds',
+      title: 'BUILDS-\\GUIDES',
+      links: Array.from({ length: 10 }, (_, index) => ({
+        name: `Link ${index + 1}`,
+        url: `https://example${index + 1}.com`,
+      })),
+    };
+
+    renderCategory(container, category);
+
+    const section = container.querySelector('section.category-section');
+    expect(section.classList.contains('wide')).toBe(true);
+  });
+
+  it('should not mark categories with fewer than 10 links as wide', () => {
+    const category = {
+      id: 'trade',
+      title: 'TRADE',
+      links: Array.from({ length: 9 }, (_, index) => ({
+        name: `Link ${index + 1}`,
+        url: `https://example${index + 1}.com`,
+      })),
+    };
+
+    renderCategory(container, category);
+
+    const section = container.querySelector('section.category-section');
+    expect(section.classList.contains('wide')).toBe(false);
+  });
+
+  it('should mark categories with more than 10 links as wide', () => {
+    const category = {
+      id: 'game-overlay',
+      title: 'GAME OVERLAY',
+      links: Array.from({ length: 11 }, (_, index) => ({
+        name: `Link ${index + 1}`,
+        url: `https://example${index + 1}.com`,
+      })),
+    };
+
+    renderCategory(container, category);
+
+    const section = container.querySelector('section.category-section');
+    expect(section.classList.contains('wide')).toBe(true);
+  });
 });
 
 describe('renderAllCategories', () => {

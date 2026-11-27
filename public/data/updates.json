@@ -1,25 +1,9 @@
 {
-  "lastUpdated": "2026-11-27T20:16:33Z",
+  "lastUpdated": "2026-11-27T20:22:53Z",
   "changelog": [
     {
       "date": "2026-11-27T20:16:33Z",
       "entries": [
-        {
-          "type": "note",
-          "message": "Audited the icons of all links: generic GitHub and Chrome Web Store icons were replaced with the projects' own logos where available (TraXile, Exile Diary, Exile UI, FluxOfExile, Soothsayer, PoEAncientsPriceHelper, XileHUD, EasyExile Trade Extension, Indie Wiki Buddy, GemCheck)"
-        },
-        {
-          "type": "note",
-          "message": "Fixed the wrong icon on Better Trading, which showed the Mozilla Add-ons icon"
-        },
-        {
-          "type": "note",
-          "message": "Added a missing icon for fyi-overlay and gave the GitHub-hosted tools without their own logo (PoE2 Leveling Codex, Atziri's Temple Planner, The Void's Decree) the GitHub icon"
-        },
-        {
-          "type": "note",
-          "message": "Links within each category are now sorted alphabetically"
-        },
         {
           "type": "added",
           "categoryId": "builds",

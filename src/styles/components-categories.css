@@ -31,7 +31,7 @@
   grid-column: 1 / -1;
 }
 
-/* Wide category for categories with more than 10 links */
+/* Wide category: two grid columns for categories with 10 or more links */
 .category-section.wide {
   grid-column: span 2;
 }
