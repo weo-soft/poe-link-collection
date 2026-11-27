@@ -1,14 +1,24 @@
 {
-  "lastUpdated": "2026-11-27T19:55:00Z",
+  "lastUpdated": "2026-11-27T20:02:22Z",
   "changelog": [
     {
-      "date": "2026-11-27T19:55:00Z",
+      "date": "2026-11-27T20:02:22Z",
       "entries": [
+        {
+          "type": "note",
+          "message": "Links within each category are now sorted alphabetically"
+        },
         {
           "type": "added",
           "categoryId": "builds",
           "linkName": "Buildschmiede",
           "linkUrl": "https://buildschmiede.de/"
+        },
+        {
+          "type": "added",
+          "categoryId": "resources",
+          "linkName": "vaal.tools",
+          "linkUrl": "https://vaal.tools/"
         }
       ]
     },

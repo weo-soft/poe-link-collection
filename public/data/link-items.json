@@ -1066,6 +1066,14 @@
     "added": "2026-01-01T00:00:00Z",
     "icon": "/images/favicons/docs.google.com.ico"
   },
+  "vaal-tools-poe2": {
+    "name": "vaal.tools",
+    "url": "https://vaal.tools/",
+    "description": "Fast Path of Exile 2 database for uniques, mods, skill gems, ascendancies, passives, crafting orbs, and trade prices",
+    "lastChecked": "2026-11-27T20:01:00Z",
+    "added": "2026-11-27T20:01:00Z",
+    "icon": "/images/favicons/vaal.tools.png"
+  },
   "watchers-eye-search": {
     "name": "Watcher's Eye Search",
     "url": "https://watcherseyesearch.com/",

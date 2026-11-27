@@ -3,29 +3,29 @@
         "id": "builds",
         "title": "BUILDS-\\GUIDES",
         "poe1": [
+            "maxroll",
+            "mobalytics-poe1",
+            "path-of-exile-builds-reddit",
+            "pobarchives",
+            "pob-codes",
+            "poebuilds-cc-poe1",
             "poe-ninja-builds",
             "poe-ninja-streamer-builds",
-            "share-pob-on-poe-ninja",
-            "pobarchives",
-            "maxroll",
             "poe-vault",
             "pohx",
-            "path-of-exile-builds-reddit",
-            "mobalytics-poe1",
-            "poebuilds-cc-poe1",
-            "pob-codes"
+            "share-pob-on-poe-ninja"
         ],
         "poe2": [
+            "buildschmiede-poe2",
+            "maxroll-poe2",
+            "mobalytics-poe2",
+            "path-of-exile-2-builds-reddit",
+            "pobarchives",
+            "poebuilds-cc-poe2",
             "poe-ninja-builds-poe2",
             "poe-ninja-passive-skill-tree-poe2",
             "poe-ninja-pob-poe2",
-            "pobarchives",
-            "maxroll-poe2",
-            "poe-vault-poe2",
-            "path-of-exile-2-builds-reddit",
-            "mobalytics-poe2",
-            "poebuilds-cc-poe2",
-            "buildschmiede-poe2"
+            "poe-vault-poe2"
         ]
     },
     "loot-filters": {
@@ -37,18 +37,18 @@
             "stupid-fat-hobbit-s-filters"
         ],
         "poe2": [
+            "demonfilter-poe2",
             "filterblade-poe2",
-            "poe2filters",
-            "demonfilter-poe2"
+            "poe2filters"
         ]
     },
     "trade": {
         "id": "trade",
         "title": "TRADE",
         "poe1": [
-            "official-trade",
             "disenchant",
             "map-search",
+            "official-trade",
             "the-forbidden-trove",
             "watchers-eye-search"
         ],
@@ -61,13 +61,13 @@
         "id": "trackers",
         "title": "TRACKERS",
         "poe1": [
-            "wealthy-exile",
-            "poe-money",
-            "traxile",
-            "exilence-ce",
             "challenges-tracker",
+            "exilence-ce",
             "poe-exchange",
-            "poestash"
+            "poe-money",
+            "poestash",
+            "traxile",
+            "wealthy-exile"
         ],
         "poe2": [
             "poe2scout",
@@ -78,11 +78,11 @@
         "id": "browser-extensions",
         "title": "BROWSER EXTENSIONS",
         "poe1": [
+            "better-trading",
             "poe-trade-helper",
-            "indie-wiki-buddy-chrome",
-            "indie-wiki-buddy-firefox",
             "gemcheck-chrome",
-            "better-trading"
+            "indie-wiki-buddy-chrome",
+            "indie-wiki-buddy-firefox"
         ],
         "poe2": [
             "indie-wiki-buddy-chrome",
@@ -93,44 +93,44 @@
         "id": "economy",
         "title": "ECONOMY",
         "poe1": [
-            "poe-ninja-economy",
-            "poe-watch",
             "gains-of-exile",
             "perandus-ledger",
-            "poe-how"
+            "poe-how",
+            "poe-ninja-economy",
+            "poe-watch"
         ],
         "poe2": [
+            "divine-tendies",
             "poe-ninja-economy-poe2",
-            "poe-watch-poe2",
-            "divine-tendies"
+            "poe-watch-poe2"
         ]
     },
     "build-tools": {
         "id": "build-tools",
         "title": "BUILD TOOLS",
         "poe1": [
-            "path-of-building-community",
             "official-skill-tree",
-            "pob-cool",
+            "path-of-building-community",
+            "path-of-pathing",
             "pobb-in",
-            "poe-planner",
-            "path-of-pathing"
+            "pob-cool",
+            "poe-planner"
         ],
         "poe2": [
             "path-of-building-community-poe2",
             "pobb-in-poe2",
-            "poe-planner-poe2",
             "pob-cool-poe2",
-            "poe2-architect"
+            "poe2-architect",
+            "poe-planner-poe2"
         ]
     },
     "labyrinth": {
         "id": "labyrinth",
         "title": "LABYRINTH",
         "poe1": [
-            "normal-lab",
             "cruel-lab",
             "merciless-lab",
+            "normal-lab",
             "uber-lab"
         ],
         "poe2": []
@@ -140,37 +140,37 @@
         "title": "GAME OVERLAY",
         "poe1": [
             "awakened-poe-trade",
-            "poe-lurker",
-            "xiletrade",
+            "chaos-recipe-enhancer",
             "exile-ui",
             "mercurytrade",
-            "poe-overlay",
-            "chaos-recipe-enhancer",
             "poe-leveling-guide",
+            "poe-lurker",
+            "poe-overlay",
             "poe-palette",
-            "xilehud-poe2"
+            "xilehud-poe2",
+            "xiletrade"
         ],
         "poe2": [
-            "exiled-exchange-2",
-            "xiletrade-poe2",
-            "exile-ui-poe2",
-            "mercurytrade-poe2",
             "exile-compass-poe2",
+            "exiled-exchange-2",
+            "exile-ui-poe2",
+            "fyi-overlay-poe2",
+            "mercurytrade-poe2",
+            "poe-ancients-price-helper",
             "sidekick-poe2",
             "xilehud-poe2",
-            "fyi-overlay-poe2",
-            "poe-ancients-price-helper"
+            "xiletrade-poe2"
         ]
     },
     "atlas": {
         "id": "atlas",
         "title": "ATLAS",
         "poe1": [
-            "poe-planner-1",
-            "poe-atlas",
-            "maps-of-exile",
             "idol-planner",
-            "poe-atlas-planner"
+            "maps-of-exile",
+            "poe-atlas",
+            "poe-atlas-planner",
+            "poe-planner-1"
         ],
         "poe2": [
             "poe-planner-atlas-poe2"
@@ -180,58 +180,59 @@
         "id": "socials",
         "title": "SOCIALS",
         "poe1": [
-            "path-of-exile-twitch",
-            "path-of-exile-reddit",
-            "path-of-exile-x",
-            "path-of-exile-facebook",
-            "path-of-exile-youtube",
+            "ggg-tracker",
             "path-of-exile-discord",
-            "ggg-tracker"
+            "path-of-exile-facebook",
+            "path-of-exile-reddit",
+            "path-of-exile-twitch",
+            "path-of-exile-x",
+            "path-of-exile-youtube"
         ],
         "poe2": [
-            "path-of-exile-twitch",
+            "ggg-tracker",
             "path-of-exile-2-reddit",
-            "path-of-exile-x",
-            "path-of-exile-facebook",
-            "path-of-exile-youtube",
             "path-of-exile-discord",
-            "ggg-tracker"
+            "path-of-exile-facebook",
+            "path-of-exile-twitch",
+            "path-of-exile-x",
+            "path-of-exile-youtube"
         ]
     },
     "crafting": {
         "id": "crafting",
         "title": "CRAFTING",
         "poe1": [
-            "poedb-modifiers",
             "craft-of-exile",
-            "vorici-chromatic-calculator",
-            "poe-cluster-jewel-calculator",
             "eldritch-implicit-modifiers",
-            "from-rogs-to-riches"
+            "from-rogs-to-riches",
+            "poe-cluster-jewel-calculator",
+            "poedb-modifiers",
+            "vorici-chromatic-calculator"
         ],
         "poe2": [
-            "poe2db-modifiers",
             "craft-of-exile-poe2",
-            "poe2htc",
-            "maxroll-instilling-calculator-poe2"
+            "maxroll-instilling-calculator-poe2",
+            "poe2db-modifiers",
+            "poe2htc"
         ]
     },
     "resources": {
         "id": "resources",
         "title": "RESOURCES",
         "poe1": [
-            "path-of-exile-wiki",
-            "poedb",
+            "gem-viability-weosoft",
             "patch-notes",
+            "path-of-exile-wiki",
             "poedata-dev",
-            "gem-viability-weosoft"
+            "poedb"
         ],
         "poe2": [
+            "patch-notes-poe2",
             "path-of-exile-2-wiki",
             "poe2db",
-            "patch-notes-poe2",
+            "poe2-spectre-spreadsheet",
             "poe2-spectre-wiki",
-            "poe2-spectre-spreadsheet"
+            "vaal-tools-poe2"
         ]
     },
     "leveling": {
@@ -239,11 +240,11 @@
         "title": "LEVELING",
         "poe1": [
             "exile-leveling",
-            "poe-leveling",
-            "poe-leveling-guide",
             "poe-gem-planner",
             "poe-progress",
-            "poecampain"
+            "poecampain",
+            "poe-leveling",
+            "poe-leveling-guide"
         ],
         "poe2": [
             "beargrump-campaign-checklist-poe2",
@@ -268,43 +269,43 @@
         "id": "more-links",
         "title": "MORE LINKS",
         "poe1": [
-            "exile-diary",
-            "exile-tools",
             "blight-anointing",
-            "poe-antiquary",
-            "patchbot",
-            "hideout-showcase",
-            "poe-aura-calculator",
-            "poe-re",
-            "poe-fish",
-            "poe-ladder",
+            "divcord-discord",
             "divination-cards",
             "exile-companion",
-            "poe-community-racing-discord",
-            "divcord-discord",
+            "exile-diary",
+            "exile-tools",
             "fishcord-discord",
-            "poe-place",
-            "timeless-jewel-calculator",
-            "timeless-historian",
-            "phrecia-idol-regex-builder",
             "flux-of-exile",
+            "hideout-showcase",
+            "patchbot",
+            "phrecia-idol-regex-builder",
+            "phrecia-map-planner",
             "poe-3-28-cheat-sheets",
-            "timeless-calc",
-            "soothsayer",
-            "poe-watchers-eye",
+            "poe-antiquary",
+            "poe-aura-calculator",
+            "poe-community-racing-discord",
+            "poe-fish",
+            "poe-ladder",
+            "poe-place",
+            "poe-re",
             "poetools",
-            "phrecia-map-planner"
+            "poe-watchers-eye",
+            "soothsayer",
+            "timeless-calc",
+            "timeless-historian",
+            "timeless-jewel-calculator"
         ],
         "poe2": [
-            "patchbot-poe2",
+            "atziri-temple-planner-poe2",
+            "atziri-temple-planner-sulozor-poe2",
+            "flux-of-exile",
             "hideout-showcase-poe2",
+            "patchbot-poe2",
+            "poe2helper",
             "poe2-re",
             "poe-ladder-poe2",
-            "poe-place-poe2",
-            "poe2helper",
-            "flux-of-exile",
-            "atziri-temple-planner-poe2",
-            "atziri-temple-planner-sulozor-poe2"
+            "poe-place-poe2"
         ]
     },
     "temp-league": {
