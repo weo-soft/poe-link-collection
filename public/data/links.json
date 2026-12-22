@@ -114,14 +114,16 @@
             "path-of-pathing",
             "pobb-in",
             "pob-cool",
-            "poe-planner"
+            "poe-planner",
+            "pob-redux"
         ],
         "poe2": [
             "path-of-building-community-poe2",
             "pobb-in-poe2",
             "pob-cool-poe2",
             "poe2-architect",
-            "poe-planner-poe2"
+            "poe-planner-poe2",
+            "pob-redux"
         ]
     },
     "labyrinth": {
@@ -312,6 +314,11 @@
         "id": "temp-league",
         "title": "TEMP LEAGUE",
         "poe1": [],
-        "poe2": []
+        "poe2": [
+            "wraeclast-war-atlas",
+            "exilesbase-castles-poe2",
+            "poe-run-castles-poe2",
+            "poestash-conquerors-poe2"
+        ]
     }
 }

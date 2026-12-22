@@ -231,6 +231,14 @@
     "added": "2026-01-01T00:00:00Z",
     "icon": "/images/favicons/pob.cool.png"
   },
+  "pob-redux": {
+    "name": "PoB Redux",
+    "url": "https://pobredux.com/",
+    "description": "Path of Building-based build planner for Path of Exile 1 and 2",
+    "lastChecked": "2026-12-22T12:56:59Z",
+    "added": "2026-12-22T12:56:59Z",
+    "icon": "/images/favicons/pobredux.com.png"
+  },
   "pobb-in": {
     "name": "POBb.in",
     "url": "https://pobb.in/",
@@ -1336,5 +1344,36 @@
     "lastChecked": "2026-11-10T21:00:00Z",
     "added": "2026-06-25T00:00:00Z",
     "icon": "/images/favicons/poe-ancients-price-helper.png"
+  },
+  "wraeclast-war-atlas": {
+    "name": "Wraeclast War Atlas",
+    "url": "https://wraeclastatlas.com/",
+    "description": "Live map of the Conquerors of Wraeclast castle war for Path of Exile 2, with faction holdings, recent captures and map notes",
+    "lastChecked": "2026-12-22T13:01:28Z",
+    "added": "2026-12-22T13:01:28Z"
+  },
+  "exilesbase-castles-poe2": {
+    "name": "Exiles Base Castles",
+    "url": "https://exilesbase.com/poe2/castles",
+    "description": "Live castle map and faction score for the Conquerors of Wraeclast leagues in Path of Exile 2",
+    "lastChecked": "2026-12-22T13:01:28Z",
+    "added": "2026-12-22T13:01:28Z",
+    "icon": "/images/favicons/exilesbase.com.png"
+  },
+  "poe-run-castles-poe2": {
+    "name": "poe.run Castle War Map",
+    "url": "https://poe.run/en/poe2/castles",
+    "description": "Castle war map for Path of Exile 2 showing holders, strength, commanders and recent captures",
+    "lastChecked": "2026-12-22T13:01:28Z",
+    "added": "2026-12-22T13:01:28Z",
+    "icon": "/images/favicons/poe.run.ico"
+  },
+  "poestash-conquerors-poe2": {
+    "name": "PoEStash Conquerors",
+    "url": "https://www.poestash.com/poe2/conquerors",
+    "description": "Standings, war map, front line and territory history for the Conquerors of Wraeclast leagues",
+    "lastChecked": "2026-12-22T13:01:28Z",
+    "added": "2026-12-22T13:01:28Z",
+    "icon": "/images/favicons/poestash.com.svg"
   }
 }
