@@ -1,6 +1,17 @@
 {
-  "lastUpdated": "2026-12-22T13:01:28Z",
+  "lastUpdated": "2026-12-22T13:09:25Z",
   "changelog": [
+    {
+      "date": "2026-12-22T13:09:25Z",
+      "entries": [
+        {
+          "type": "added",
+          "categoryId": "temp-league",
+          "linkName": "Exalted Castles",
+          "linkUrl": "https://exalted.gg/poe2/castles?v=hu9pu"
+        }
+      ]
+    },
     {
       "date": "2026-12-22T13:01:28Z",
       "entries": [

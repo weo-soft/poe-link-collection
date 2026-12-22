@@ -1375,5 +1375,13 @@
     "lastChecked": "2026-12-22T13:01:28Z",
     "added": "2026-12-22T13:01:28Z",
     "icon": "/images/favicons/poestash.com.svg"
+  },
+  "exalted-castles-poe2": {
+    "name": "Exalted Castles",
+    "url": "https://exalted.gg/poe2/castles?v=hu9pu",
+    "description": "Live map of every Path of Exile 2 castle with faction control, Power, commanders and recent captures",
+    "lastChecked": "2026-12-22T13:09:25Z",
+    "added": "2026-12-22T13:09:25Z",
+    "icon": "/images/favicons/exalted.gg.ico"
   }
 }
