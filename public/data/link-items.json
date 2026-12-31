@@ -1383,5 +1383,53 @@
     "lastChecked": "2026-12-22T13:09:25Z",
     "added": "2026-12-22T13:09:25Z",
     "icon": "/images/favicons/exalted.gg.ico"
+  },
+  "exilesbase-regex-poe2": {
+    "name": "Exiles Base Regex",
+    "url": "https://exilesbase.com/poe2/regex",
+    "description": "Regex for waystones, tablets, relics and vendor gear in Path of Exile 2",
+    "lastChecked": "2026-12-31T00:00:00Z",
+    "added": "2026-12-31T00:00:00Z",
+    "icon": "/images/favicons/exilesbase.com.png"
+  },
+  "exilesbase-filters-poe2": {
+    "name": "Exiles Base Loot Filter",
+    "url": "https://exilesbase.com/poe2/filters",
+    "description": "Path of Exile 2 loot filters that follow the hour's exchange prices, four strictness levels",
+    "lastChecked": "2026-12-31T00:00:00Z",
+    "added": "2026-12-31T00:00:00Z",
+    "icon": "/images/favicons/exilesbase.com.png"
+  },
+  "exilesbase-atlas-poe2": {
+    "name": "Exiles Base Atlas Planner",
+    "url": "https://exilesbase.com/poe2/atlas",
+    "description": "Path of Exile 2 atlas tree planner with ready trees for Abyss, Breach and Expedition",
+    "lastChecked": "2026-12-31T00:00:00Z",
+    "added": "2026-12-31T00:00:00Z",
+    "icon": "/images/favicons/exilesbase.com.png"
+  },
+  "exilesbase-tree-poe2": {
+    "name": "Exiles Base Planner",
+    "url": "https://exilesbase.com/poe2/tree",
+    "description": "Path of Exile 2 passive tree and build planner with Path of Building import",
+    "lastChecked": "2026-12-31T00:00:00Z",
+    "added": "2026-12-31T00:00:00Z",
+    "icon": "/images/favicons/exilesbase.com.png"
+  },
+  "exilesbase-crafting-poe2": {
+    "name": "Exiles Base Crafting Simulator",
+    "url": "https://exilesbase.com/poe2/crafting",
+    "description": "Crafting simulator for Path of Exile 2: mods, tiers and estimated odds",
+    "lastChecked": "2026-12-31T00:00:00Z",
+    "added": "2026-12-31T00:00:00Z",
+    "icon": "/images/favicons/exilesbase.com.png"
+  },
+  "exilesbase-genesis-poe2": {
+    "name": "Exiles Base Genesis Tree",
+    "url": "https://exilesbase.com/poe2/genesis-tree",
+    "description": "Genesis Tree planner for Path of Exile 2 with ready layouts",
+    "lastChecked": "2026-12-31T00:00:00Z",
+    "added": "2026-12-31T00:00:00Z",
+    "icon": "/images/favicons/exilesbase.com.png"
   }
 }
