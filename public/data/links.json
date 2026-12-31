@@ -39,7 +39,8 @@
         "poe2": [
             "demonfilter-poe2",
             "filterblade-poe2",
-            "poe2filters"
+            "poe2filters",
+            "exilesbase-filters-poe2"
         ]
     },
     "trade": {
@@ -123,7 +124,8 @@
             "pob-cool-poe2",
             "poe2-architect",
             "poe-planner-poe2",
-            "pob-redux"
+            "pob-redux",
+            "exilesbase-tree-poe2"
         ]
     },
     "labyrinth": {
@@ -175,7 +177,8 @@
             "poe-planner-1"
         ],
         "poe2": [
-            "poe-planner-atlas-poe2"
+            "poe-planner-atlas-poe2",
+            "exilesbase-atlas-poe2"
         ]
     },
     "socials": {
@@ -215,7 +218,8 @@
             "craft-of-exile-poe2",
             "maxroll-instilling-calculator-poe2",
             "poe2db-modifiers",
-            "poe2htc"
+            "poe2htc",
+            "exilesbase-crafting-poe2"
         ]
     },
     "resources": {
@@ -307,7 +311,9 @@
             "poe2helper",
             "poe2-re",
             "poe-ladder-poe2",
-            "poe-place-poe2"
+            "poe-place-poe2",
+            "exilesbase-regex-poe2",
+            "exilesbase-genesis-poe2"
         ]
     },
     "temp-league": {
